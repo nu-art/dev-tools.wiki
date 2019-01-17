@@ -14,6 +14,13 @@ When you want to clean clone your repo, don't forget to add **--recursive**:
 git clone git@github.com:${yourProject}.git --recursive
 ```
 
+
+***
+
+Now, in your **~/.bash_profile**, add the following:
+
+(**Don't forget to replace my user name with yours**)
+
 ```
 export githubUserName=TacB0sS <= Your User Name here!!
 
